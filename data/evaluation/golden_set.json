@@ -1,0 +1,3139 @@
+{
+  "dataset_name": "Resume Matcher Golden Evaluation Set",
+  "version": "1.0.0",
+  "status": "frozen_holdout",
+  "synthetic_only": true,
+  "created_for": "Week 2 Task 3 - measuring resume/job match quality",
+  "label_scale": "0-3 ordinal human relevance labels",
+  "pair_count": 120,
+  "role_families": [
+    "AI/ML",
+    "Backend",
+    "Frontend",
+    "Data"
+  ],
+  "hard_negative_count": 32,
+  "hard_negative_fraction": 0.2667,
+  "records": [
+    {
+      "pair_id": "ai-ml-001",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; Python, pandas, scikit-learn, train/test split, cross-validation, precision/recall, and a deployed FastAPI model API. Project: spam classifier with pytest and Docker. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "ai-ml-002",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years building Python ML pipelines with pandas, scikit-learn, feature engineering, cross-validation, model evaluation, FastAPI deployment, Docker and MLflow. Shipped a monitored classification service. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "ai-ml-003",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; Python, pandas, scikit-learn, train/test split, cross-validation, precision/recall, and a deployed FastAPI model API. Project: spam classifier with pytest and Docker. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "ai-ml-004",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years building Python ML pipelines with pandas, scikit-learn, feature engineering, cross-validation, model evaluation, FastAPI deployment, Docker and MLflow. Shipped a monitored classification service. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "ai-ml-005",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; Python, pandas, scikit-learn, train/test split, cross-validation, precision/recall, and a deployed FastAPI model API. Project: spam classifier with pytest and Docker. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "ai-ml-006",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years building Python ML pipelines with pandas, scikit-learn, feature engineering, cross-validation, model evaluation, FastAPI deployment, Docker and MLflow. Shipped a monitored classification service. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "ai-ml-007",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; Python, pandas, scikit-learn, train/test split, cross-validation, precision/recall, and a deployed FastAPI model API. Project: spam classifier with pytest and Docker. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "ai-ml-008",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years building Python ML pipelines with pandas, scikit-learn, feature engineering, cross-validation, model evaluation, FastAPI deployment, Docker and MLflow. Shipped a monitored classification service. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "ai-ml-009",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Recent graduate with Python, pandas, NumPy, scikit-learn coursework and a regression project. Understands train/test split and metrics; no production deployment. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "ai-ml-010",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years as data analyst using Python, pandas, SQL and basic scikit-learn models. Strong evaluation fundamentals; limited API serving and MLOps experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "ai-ml-011",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Recent graduate with Python, pandas, NumPy, scikit-learn coursework and a regression project. Understands train/test split and metrics; no production deployment. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "ai-ml-012",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years as data analyst using Python, pandas, SQL and basic scikit-learn models. Strong evaluation fundamentals; limited API serving and MLOps experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "ai-ml-013",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Recent graduate with Python, pandas, NumPy, scikit-learn coursework and a regression project. Understands train/test split and metrics; no production deployment. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "ai-ml-014",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years as data analyst using Python, pandas, SQL and basic scikit-learn models. Strong evaluation fundamentals; limited API serving and MLOps experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "ai-ml-015",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Recent graduate with Python, pandas, NumPy, scikit-learn coursework and a regression project. Understands train/test split and metrics; no production deployment. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "ai-ml-016",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, pandas, NumPy and statistics projects. No machine-learning model training, evaluation or deployment experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "ai-ml-017",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Data scientist focused on dashboards, SQL and descriptive analytics. Some Python scripting; no scikit-learn pipeline or model evaluation ownership. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "ai-ml-018",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, pandas, NumPy and statistics projects. No machine-learning model training, evaluation or deployment experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "ai-ml-019",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Data scientist focused on dashboards, SQL and descriptive analytics. Some Python scripting; no scikit-learn pipeline or model evaluation ownership. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "ai-ml-020",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, pandas, NumPy and statistics projects. No machine-learning model training, evaluation or deployment experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "ai-ml-021",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Data scientist focused on dashboards, SQL and descriptive analytics. Some Python scripting; no scikit-learn pipeline or model evaluation ownership. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "ai-ml-022",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, pandas, NumPy and statistics projects. No machine-learning model training, evaluation or deployment experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "ai-ml-023",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Senior Java engineer building Spring Boot microservices, Oracle databases and Kafka. No Python, ML libraries or model evaluation experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "ai-ml-024",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with C# .NET desktop applications and SQL Server coursework. No Python or machine-learning projects. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "ai-ml-025",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Senior Java engineer building Spring Boot microservices, Oracle databases and Kafka. No Python, ML libraries or model evaluation experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "ai-ml-026",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with C# .NET desktop applications and SQL Server coursework. No Python or machine-learning projects. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "ai-ml-027",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Senior Java engineer building Spring Boot microservices, Oracle databases and Kafka. No Python, ML libraries or model evaluation experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "ai-ml-028",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with C# .NET desktop applications and SQL Server coursework. No Python or machine-learning projects. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "ai-ml-029",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Senior Java engineer building Spring Boot microservices, Oracle databases and Kafka. No Python, ML libraries or model evaluation experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "ai-ml-030",
+      "role_family": "AI/ML",
+      "job": {
+        "title": "Junior Machine Learning Engineer",
+        "must_have": [
+          "Python",
+          "scikit-learn",
+          "pandas",
+          "model evaluation"
+        ],
+        "prefers": [
+          "FastAPI",
+          "Docker",
+          "MLflow"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with C# .NET desktop applications and SQL Server coursework. No Python or machine-learning projects. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "backend-001",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; Python, FastAPI, PostgreSQL, SQLAlchemy, REST API, pytest and Docker. Built and deployed an authentication API. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "backend-002",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years developing Python FastAPI services, REST endpoints, PostgreSQL schemas, SQLAlchemy, pytest and Docker. Deployed APIs with logging and CI. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "backend-003",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; Python, FastAPI, PostgreSQL, SQLAlchemy, REST API, pytest and Docker. Built and deployed an authentication API. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "backend-004",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years developing Python FastAPI services, REST endpoints, PostgreSQL schemas, SQLAlchemy, pytest and Docker. Deployed APIs with logging and CI. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "backend-005",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; Python, FastAPI, PostgreSQL, SQLAlchemy, REST API, pytest and Docker. Built and deployed an authentication API. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "backend-006",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years developing Python FastAPI services, REST endpoints, PostgreSQL schemas, SQLAlchemy, pytest and Docker. Deployed APIs with logging and CI. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "backend-007",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; Python, FastAPI, PostgreSQL, SQLAlchemy, REST API, pytest and Docker. Built and deployed an authentication API. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "backend-008",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years developing Python FastAPI services, REST endpoints, PostgreSQL schemas, SQLAlchemy, pytest and Docker. Deployed APIs with logging and CI. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "backend-009",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, Flask, SQL and REST API coursework. Built a small CRUD service; no FastAPI or automated tests yet. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "backend-010",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years building Django applications with Python, PostgreSQL and REST APIs. Strong backend skills; limited FastAPI and pytest exposure. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "backend-011",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, Flask, SQL and REST API coursework. Built a small CRUD service; no FastAPI or automated tests yet. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "backend-012",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years building Django applications with Python, PostgreSQL and REST APIs. Strong backend skills; limited FastAPI and pytest exposure. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "backend-013",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, Flask, SQL and REST API coursework. Built a small CRUD service; no FastAPI or automated tests yet. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "backend-014",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years building Django applications with Python, PostgreSQL and REST APIs. Strong backend skills; limited FastAPI and pytest exposure. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "backend-015",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, Flask, SQL and REST API coursework. Built a small CRUD service; no FastAPI or automated tests yet. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "backend-016",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python scripting, data structures and SQL basics. No backend framework, REST API or deployed service project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "backend-017",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Python automation analyst using scripts and SQL reports. No web framework, API design or production backend experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "backend-018",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python scripting, data structures and SQL basics. No backend framework, REST API or deployed service project. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "backend-019",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Python automation analyst using scripts and SQL reports. No web framework, API design or production backend experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "backend-020",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python scripting, data structures and SQL basics. No backend framework, REST API or deployed service project. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "backend-021",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Python automation analyst using scripts and SQL reports. No web framework, API design or production backend experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "backend-022",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python scripting, data structures and SQL basics. No backend framework, REST API or deployed service project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "backend-023",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Backend Engineer with five years in Java Spring Boot, Oracle, Hibernate and Kafka. No Python backend framework or Python API project. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "backend-024",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with PHP Laravel, MySQL and basic JavaScript projects. No Python or FastAPI experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "backend-025",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Backend Engineer with five years in Java Spring Boot, Oracle, Hibernate and Kafka. No Python backend framework or Python API project. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "backend-026",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with PHP Laravel, MySQL and basic JavaScript projects. No Python or FastAPI experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "backend-027",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Backend Engineer with five years in Java Spring Boot, Oracle, Hibernate and Kafka. No Python backend framework or Python API project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "backend-028",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with PHP Laravel, MySQL and basic JavaScript projects. No Python or FastAPI experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "backend-029",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Backend Engineer with five years in Java Spring Boot, Oracle, Hibernate and Kafka. No Python backend framework or Python API project. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "backend-030",
+      "role_family": "Backend",
+      "job": {
+        "title": "Junior Python Backend Engineer",
+        "must_have": [
+          "Python",
+          "FastAPI",
+          "SQL",
+          "REST APIs"
+        ],
+        "prefers": [
+          "pytest",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with PHP Laravel, MySQL and basic JavaScript projects. No Python or FastAPI experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "frontend-001",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; JavaScript, TypeScript, React, HTML, CSS and responsive design. Built a Next.js dashboard integrating REST APIs with component tests. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "frontend-002",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years delivering React and TypeScript interfaces, semantic HTML, responsive CSS, Next.js routing, REST integration and frontend testing. Shipped accessible dashboards. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "frontend-003",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; JavaScript, TypeScript, React, HTML, CSS and responsive design. Built a Next.js dashboard integrating REST APIs with component tests. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "frontend-004",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years delivering React and TypeScript interfaces, semantic HTML, responsive CSS, Next.js routing, REST integration and frontend testing. Shipped accessible dashboards. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "frontend-005",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; JavaScript, TypeScript, React, HTML, CSS and responsive design. Built a Next.js dashboard integrating REST APIs with component tests. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "frontend-006",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years delivering React and TypeScript interfaces, semantic HTML, responsive CSS, Next.js routing, REST integration and frontend testing. Shipped accessible dashboards. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "frontend-007",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; JavaScript, TypeScript, React, HTML, CSS and responsive design. Built a Next.js dashboard integrating REST APIs with component tests. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "frontend-008",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years delivering React and TypeScript interfaces, semantic HTML, responsive CSS, Next.js routing, REST integration and frontend testing. Shipped accessible dashboards. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "frontend-009",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with JavaScript, HTML, CSS and Vue projects. Understands components and API calls; no React or TypeScript project yet. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "frontend-010",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years building Angular and TypeScript applications with HTML/CSS and REST integrations. Strong frontend fundamentals; limited React experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "frontend-011",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with JavaScript, HTML, CSS and Vue projects. Understands components and API calls; no React or TypeScript project yet. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "frontend-012",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years building Angular and TypeScript applications with HTML/CSS and REST integrations. Strong frontend fundamentals; limited React experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "frontend-013",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with JavaScript, HTML, CSS and Vue projects. Understands components and API calls; no React or TypeScript project yet. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "frontend-014",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years building Angular and TypeScript applications with HTML/CSS and REST integrations. Strong frontend fundamentals; limited React experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "frontend-015",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with JavaScript, HTML, CSS and Vue projects. Understands components and API calls; no React or TypeScript project yet. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "frontend-016",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Figma UI designs and basic HTML/CSS. No JavaScript framework or interactive frontend project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "frontend-017",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "UX designer with strong Figma prototyping and design systems. Basic HTML/CSS familiarity; no production JavaScript development. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "frontend-018",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Figma UI designs and basic HTML/CSS. No JavaScript framework or interactive frontend project. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "frontend-019",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "UX designer with strong Figma prototyping and design systems. Basic HTML/CSS familiarity; no production JavaScript development. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "frontend-020",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Figma UI designs and basic HTML/CSS. No JavaScript framework or interactive frontend project. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "frontend-021",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "UX designer with strong Figma prototyping and design systems. Basic HTML/CSS familiarity; no production JavaScript development. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "frontend-022",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Figma UI designs and basic HTML/CSS. No JavaScript framework or interactive frontend project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "frontend-023",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Frontend Engineer specializing in Java Swing desktop applications and Oracle Forms. No JavaScript, React or browser UI work. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "frontend-024",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate focused on Python data analysis and SQL reports. No HTML, CSS, JavaScript or frontend projects. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "frontend-025",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Frontend Engineer specializing in Java Swing desktop applications and Oracle Forms. No JavaScript, React or browser UI work. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "frontend-026",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate focused on Python data analysis and SQL reports. No HTML, CSS, JavaScript or frontend projects. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "frontend-027",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Frontend Engineer specializing in Java Swing desktop applications and Oracle Forms. No JavaScript, React or browser UI work. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "frontend-028",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate focused on Python data analysis and SQL reports. No HTML, CSS, JavaScript or frontend projects. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "frontend-029",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Frontend Engineer specializing in Java Swing desktop applications and Oracle Forms. No JavaScript, React or browser UI work. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "frontend-030",
+      "role_family": "Frontend",
+      "job": {
+        "title": "Junior Frontend Developer",
+        "must_have": [
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "HTML/CSS"
+        ],
+        "prefers": [
+          "Next.js",
+          "testing",
+          "REST API integration"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate focused on Python data analysis and SQL reports. No HTML, CSS, JavaScript or frontend projects. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "data-001",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; SQL joins, Python, pandas, data cleaning, exploratory analysis and Power BI dashboards. Completed an end-to-end sales analytics project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "data-002",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years analyzing business data with SQL, Python, pandas, statistical summaries and Power BI. Built reusable dashboards and validated reporting datasets. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "data-003",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; SQL joins, Python, pandas, data cleaning, exploratory analysis and Power BI dashboards. Completed an end-to-end sales analytics project. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "data-004",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years analyzing business data with SQL, Python, pandas, statistical summaries and Power BI. Built reusable dashboards and validated reporting datasets. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "data-005",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; SQL joins, Python, pandas, data cleaning, exploratory analysis and Power BI dashboards. Completed an end-to-end sales analytics project. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "data-006",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years analyzing business data with SQL, Python, pandas, statistical summaries and Power BI. Built reusable dashboards and validated reporting datasets. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "data-007",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "BSCS graduate; SQL joins, Python, pandas, data cleaning, exploratory analysis and Power BI dashboards. Completed an end-to-end sales analytics project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "data-008",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Two years analyzing business data with SQL, Python, pandas, statistical summaries and Power BI. Built reusable dashboards and validated reporting datasets. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 3,
+      "hard_negative": false,
+      "label_rationale": "Meets all core requirements and demonstrates directly relevant project or production evidence."
+    },
+    {
+      "pair_id": "data-009",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with SQL, Excel, Power BI and statistics coursework. Built dashboards; limited Python and pandas experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "data-010",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years as BI analyst using SQL, Tableau, Excel and dimensional models. Strong visualization and querying; limited Python data wrangling. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "data-011",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with SQL, Excel, Power BI and statistics coursework. Built dashboards; limited Python and pandas experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "data-012",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years as BI analyst using SQL, Tableau, Excel and dimensional models. Strong visualization and querying; limited Python data wrangling. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "data-013",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with SQL, Excel, Power BI and statistics coursework. Built dashboards; limited Python and pandas experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "data-014",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Three years as BI analyst using SQL, Tableau, Excel and dimensional models. Strong visualization and querying; limited Python data wrangling. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "data-015",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with SQL, Excel, Power BI and statistics coursework. Built dashboards; limited Python and pandas experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 2,
+      "hard_negative": false,
+      "label_rationale": "Meets most core requirements; one preferred tool or production practice is missing, but the skills transfer directly."
+    },
+    {
+      "pair_id": "data-016",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, pandas and NumPy coursework but no SQL, dashboard or stakeholder reporting project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "data-017",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Python developer with API and automation experience. Basic SQL exposure; no analytics, visualization or reporting portfolio. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "data-018",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, pandas and NumPy coursework but no SQL, dashboard or stakeholder reporting project. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "data-019",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Python developer with API and automation experience. Basic SQL exposure; no analytics, visualization or reporting portfolio. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "data-020",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, pandas and NumPy coursework but no SQL, dashboard or stakeholder reporting project. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "data-021",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Python developer with API and automation experience. Basic SQL exposure; no analytics, visualization or reporting portfolio. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "data-022",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with Python, pandas and NumPy coursework but no SQL, dashboard or stakeholder reporting project. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 1,
+      "hard_negative": false,
+      "label_rationale": "Has adjacent foundational skills, but misses multiple core requirements or lacks evidence of the central workflow."
+    },
+    {
+      "pair_id": "data-023",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Data platform engineer using Java, Kafka, Spark Scala and Oracle administration. No Python pandas analysis or BI dashboard delivery. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "data-024",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with React, TypeScript and CSS portfolio. No SQL, Python analytics or data visualization experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "data-025",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Data platform engineer using Java, Kafka, Spark Scala and Oracle administration. No Python pandas analysis or BI dashboard delivery. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "data-026",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with React, TypeScript and CSS portfolio. No SQL, Python analytics or data visualization experience. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "data-027",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Data platform engineer using Java, Kafka, Spark Scala and Oracle administration. No Python pandas analysis or BI dashboard delivery. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "data-028",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with React, TypeScript and CSS portfolio. No SQL, Python analytics or data visualization experience. Evidence is limited to the tools and projects stated; no unstated skills are assumed."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "data-029",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "experienced",
+        "length_band": "long",
+        "text": "Data platform engineer using Java, Kafka, Spark Scala and Oracle administration. No Python pandas analysis or BI dashboard delivery. No additional framework or platform experience is claimed beyond the profile above."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    },
+    {
+      "pair_id": "data-030",
+      "role_family": "Data",
+      "job": {
+        "title": "Junior Data Analyst",
+        "must_have": [
+          "SQL",
+          "Python",
+          "pandas",
+          "data visualization"
+        ],
+        "prefers": [
+          "Power BI",
+          "Tableau",
+          "statistics"
+        ]
+      },
+      "resume": {
+        "experience_band": "fresh_graduate",
+        "length_band": "short",
+        "text": "Graduate with React, TypeScript and CSS portfolio. No SQL, Python analytics or data visualization experience. This profile contains the complete candidate evidence available for this evaluation pair."
+      },
+      "relevance_label": 0,
+      "hard_negative": true,
+      "label_rationale": "Hard negative: plausible or similar title/background, but the required core stack or role capability is absent."
+    }
+  ]
+}
